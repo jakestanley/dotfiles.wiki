@@ -143,6 +143,15 @@ Adding the `FONT` environment variable to `/etc/vconsole.conf` changes the conso
 - ter-112n.psf.gz
 - ter-114b.psf.gz (for small or high DPI screens)
 
+### Microsoft fonts
+
+One problem I have is that the included font packages aren't comprehensive enough and loads of websites end up defaulting to monospaced fonts. Since most of my Linux installations are run inside a VirtualBox VM or shared a hard drive with a Windows installation, mounting the fonts folder and linking that is a workaround I'm happy with. See [this article on the Arch wiki](https://wiki.archlinux.org/index.php/Microsoft_fonts#Using_fonts_from_a_Windows_partition) for more information
+
+Example `etc/fstab` entry
+```
+Fonts 	/windows/fonts 		vboxsf 	gid=1000,uid=1000 	0 0
+```
+
 ## Third party packages
 
 These packages are provided via third party repositories and can be installed and updated with `pacman` once the repository has been added to the `pacman` configuration.
