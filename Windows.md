@@ -60,3 +60,4 @@ YMMV.
 - Docker Toolbox
 - Eclipse IDE for Java
 - Blizzard App
+- [MinGW](https://sourceforge.net/projects/mingw-w64/files/) (provides gcc, etc)
