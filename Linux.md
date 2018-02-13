@@ -57,6 +57,7 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - tmux
 - trash-cli
 - go
+- liteide
 - lxappearance
 - pandoc
 - dconf-editor
