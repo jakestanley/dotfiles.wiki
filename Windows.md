@@ -21,6 +21,7 @@ YMMV.
 - youtube-dl
 - maven
 - golang
+- liteide
 - steam
 - winscp
 - veracrypt
