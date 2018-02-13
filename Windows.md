@@ -48,9 +48,11 @@ YMMV.
 - audacity
 - mpc-hc
 - ccleaner
+- paint.net
 
 #### Trialing
 - hashtab
+- tiled
 
 ### Manual
 - Oracle JDK 8
