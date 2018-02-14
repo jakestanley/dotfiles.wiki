@@ -12,6 +12,9 @@
 `nvm install --lts`
 
 ## Installing global packages
+
+`npm install -g <package_name>`
+
 If it's something you use across the system, you'll want to install with the `-g` flag. Omit the flag if you're just installing something like an Angular app dependency.
 
 As JSHint will be used anywhere, you should add the `-g` flag.
