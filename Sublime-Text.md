@@ -21,6 +21,7 @@ You can install multiple packages at once with package control using `Package Co
 - YAML Nav
 - Markdown Preview
 - JsFormat
+- JSHint (requires `npm install -g jshint`)
 - Git
 - Indent XML
 - Base16 Color Schemes
