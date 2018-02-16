@@ -17,7 +17,7 @@ You can install multiple packages at once with package control using `Package Co
 - TypeScript
 - AppendSemiColon
 - ShellScriptImproved
-- TrailingSpaces
+- Golang Build
 - YAML Nav
 - Markdown Preview
 - JsFormat
