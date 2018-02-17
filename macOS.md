@@ -12,6 +12,7 @@
 - screenfetch
 - tree
 - trash-cli
+- gdb
 
 ### Python packages
 
