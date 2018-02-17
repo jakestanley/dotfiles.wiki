@@ -11,6 +11,7 @@
 - cmatrix
 - screenfetch
 - tree
+- trash-cli
 
 ### Python packages
 
@@ -27,4 +28,6 @@ I've already covered this [in my Linux documentation](./Linux#python-packages). 
 
 - github
 - caffeine
+- tiled
+- gimp
 
