@@ -57,6 +57,7 @@ YMMV.
 ### Manual
 - Oracle JDK 8
 - [partitionwizard](https://www.partitionwizard.com/)
+- [jnes](https://www.emuparadise.me/Nintendo_Entertainment_System_Emulators/Windows/JNES/46)
 - Docker Toolbox
 - Eclipse IDE for Java
 - Blizzard App
