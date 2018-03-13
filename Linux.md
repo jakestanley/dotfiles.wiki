@@ -122,6 +122,7 @@ I think I've set up python/pip incorrectly every time I've done it until now, so
 - swagger-codegen
 - ddate
 - dropbox
+- clipmenu (clipboard management)
 
 ### Obtaining AUR packages
 
