@@ -112,6 +112,7 @@ I think I've set up python/pip incorrectly every time I've done it until now, so
 - sqlcl
 - ultra-flat-icons-blue
 - gtk-theme-arc-git
+- i3blocks-git
 - gitflow-avh
 - escrotum-git
 - myrepos
@@ -182,7 +183,8 @@ These packages are specific to certain use cases so I didn't want to include the
 ### i3 desktop environment
 
 - i3status
-- i3-gaps (AUR)
+- i3-gaps-next-git (AUR)
+- i3blocks-git (AUR)
 
 ### Mate desktop environment
 
