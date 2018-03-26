@@ -175,6 +175,7 @@ Some software requires manual intervention. Fortunately this is a short list.
 - fzf [(github)](https://github.com/junegunn/fzf/)
 - fly
 - IntelliJ IDEA Ultimate Edition [(website)](https://www.jetbrains.com/idea/download/)
+- Oracle SQL Developer [(website)](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html)
 
 ## Desktop environments
 
