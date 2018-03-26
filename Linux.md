@@ -95,6 +95,7 @@ gpasswd -a jake docker
 - awscli
 - awsebcli
 - boto3
+- python-dbus
 
 ### Obtaining the Python package manager 'pip'
 
