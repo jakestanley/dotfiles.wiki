@@ -18,3 +18,4 @@ Don't sync history and open tabs on a work machine!
 ### Work
 - Lastpass
 - SwitchyOmega
+- WAToolkit
