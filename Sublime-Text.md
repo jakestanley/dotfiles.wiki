@@ -27,3 +27,7 @@ You can install multiple packages at once with package control using `Package Co
 - Base16 Color Schemes
 - Color Highlighter
 - ShellScriptImproved
+
+Trialling
+- [cucumber](https://packagecontrol.io/packages/Cucumber)
+- [Gherkin (Cucumber) Formatter](https://packagecontrol.io/packages/Gherkin%20(Cucumber)%20Formatter)
