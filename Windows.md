@@ -53,6 +53,8 @@ YMMV.
 #### Trialing
 - hashtab
 - tiled
+- lame (MP3 encoding library)
+- eac (Exact Audio Copy)
 
 ### Manual
 - Oracle JDK 8
