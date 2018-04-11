@@ -54,7 +54,7 @@ YMMV.
 - hashtab
 - tiled
 - lame (MP3 encoding library)
-- eac (Exact Audio Copy)
+- cdex (Rip CDs)
 
 ### Manual
 - Oracle JDK 8
