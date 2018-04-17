@@ -14,6 +14,7 @@ Don't sync history and open tabs on a work machine!
 - Save to Pocket
 - Read Mode
 - Empty New Tab Page
+- ChroPath (XPath)
 
 ### Work
 - Lastpass
