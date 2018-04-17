@@ -70,9 +70,7 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - fdupes
 - base-devel (for development, not installed by default in Manjaro Linux)
 - figlet
-
-#### Trialing
-- tiled
+- gwenview
 
 #### multilib
 
