@@ -55,12 +55,13 @@ YMMV.
 - tiled
 - lame (MP3 encoding library)
 - cdex (Rip CDs)
+- docker-kitematic
 
 ### Manual
 - Oracle JDK 8
 - [partitionwizard](https://www.partitionwizard.com/)
 - [jnes](https://www.emuparadise.me/Nintendo_Entertainment_System_Emulators/Windows/JNES/46)
-- Docker Toolbox
+- Docker or Docker Toolbox (pick one. voids VirtualBox)
 - Eclipse IDE for Java
 - Blizzard App
 - [gcc](https://sourceforge.net/projects/tdm-gcc/files/) - the regular MinGW installer currently doesn't work
