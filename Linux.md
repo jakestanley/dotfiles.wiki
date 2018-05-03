@@ -6,6 +6,8 @@ My distro of choice for a while has been Arch Linux. The AUR makes it really eas
 
 These packages are available in the official Arch Linux repositories
 
+Use `pacman --query --explicit` to list packages that have been manually installed and (probably) have no dependents.
+
 ### Guest in VirtualBox
 
 Assuming you're using the Arch kernel, you'll need to install these packages first and enable relevant modules for VirtualBox guest support.
