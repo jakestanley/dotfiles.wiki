@@ -62,7 +62,6 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - gdb
 - liteide
 - lxappearance
-- pandoc
 - dconf-editor
 - clementine
 - nethack
@@ -126,6 +125,7 @@ I think I've set up python/pip incorrectly every time I've done it until now, so
 - dropbox
 - clipmenu (clipboard management)
 - diceware
+- tkpacman
 
 ### Obtaining AUR packages
 
