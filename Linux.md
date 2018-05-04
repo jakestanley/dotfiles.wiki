@@ -89,22 +89,6 @@ passwd jake
 gpasswd -a jake docker
 ```
 
-## Python packages
-
-- awscli
-- awsebcli
-- boto3
-- dbus-python
-
-### Obtaining the Python package manager 'pip'
-
-I think I've set up python/pip incorrectly every time I've done it until now, so I'm going to try and document what I consider the _right_ way to do it. You should do this when logged in as your day to day user.
-
-- Download get-pip.py: `wget https://bootstrap.pypa.io/get-pip.py`
-- `python get-pip.py --user` (the user part is very important)
-- Use `python -m pip install -U <package> --user` to install/upgrade packages.
-- Add `$HOME/.local/bin` to your path variable
-
 ## AUR packages
 
 - shellcheck
