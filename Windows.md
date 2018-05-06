@@ -49,6 +49,7 @@ YMMV.
 - mpc-hc
 - ccleaner
 - paint.net
+- nmm (Nexus Mod Manager)
 
 #### Trialing
 - hashtab
