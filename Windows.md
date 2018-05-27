@@ -6,7 +6,7 @@ YMMV.
 
 ## Packages
 
-### Automated via Chocolatey
+### Chocolatey
 
 - sublimetext3
 - git
@@ -42,7 +42,6 @@ YMMV.
 - curl
 - cpu-z
 - gpu-z
-- f.lux
 - discord
 - openssh
 - audacity
@@ -57,6 +56,9 @@ YMMV.
 - lame (MP3 encoding library)
 - cdex (Rip CDs)
 - docker-kitematic
+
+### Legacy
+- f.lux
 
 ### Manual
 - Oracle JDK 8
