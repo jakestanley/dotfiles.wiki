@@ -49,6 +49,7 @@ YMMV.
 - ccleaner
 - paint.net
 - nmm (Nexus Mod Manager)
+- gitkraken
 
 #### Trialing
 - hashtab
