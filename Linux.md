@@ -173,6 +173,11 @@ Jun 15 13:23:55 js-arch-vm dropbox[14660]: dropbox: load fq extension '/opt/drop
 Jun 15 13:23:55 js-arch-vm dropbox[14585]: Please visit https://www.dropbox.com/cli_link_nonce?nonce=abc123
 ```
 
+Once Dropbox has been successfully linked, you should see this in the above output:
+```
+Jun 15 13:46:51 js-arch-vm dropbox[413]: This computer is now linked to Dropbox. Welcome Jacob
+```
+
 ## Desktop environments
 
 These packages are specific to certain use cases so I didn't want to include them with the general purpose packages.
