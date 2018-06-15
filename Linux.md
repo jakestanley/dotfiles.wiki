@@ -106,7 +106,8 @@ gpasswd -a jake docker
 - shunit2
 - swagger-codegen
 - ddate
-- dropbox (see #Dropbox for more information on how to set this up)
+- dropbox
+- dropbox-cli
 - clipmenu (clipboard management)
 - diceware
 - tkpacman
