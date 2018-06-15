@@ -106,7 +106,7 @@ gpasswd -a jake docker
 - shunit2
 - swagger-codegen
 - ddate
-- dropbox
+- dropbox (see #Dropbox for more information on how to set this up)
 - clipmenu (clipboard management)
 - diceware
 - tkpacman
@@ -161,6 +161,17 @@ Some software requires manual intervention. Fortunately this is a short list.
 - fly
 - IntelliJ IDEA Ultimate Edition [(website)](https://www.jetbrains.com/idea/download/)
 - Oracle SQL Developer [(website)](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html)
+
+## Dropbox
+
+Dropbox has a user `systemd` service that can be enabled and started with `sudo systemctl status dropbox@jake`. Check the status for a link that you can use to link your Dropbox account.
+
+Running `sudo systemctl status dropbox@jake` should show the following if you have not linked your account:
+```
+Jun 15 13:23:55 js-arch-vm dropbox[14660]: dropbox: load fq extension '/opt/dropbox/cpuid.compiled._cpuid.so'
+Jun 15 13:23:55 js-arch-vm dropbox[14660]: dropbox: load fq extension '/opt/dropbox/linuxffi.resolv.compiled._linux>
+Jun 15 13:23:55 js-arch-vm dropbox[14585]: Please visit https://www.dropbox.com/cli_link_nonce?nonce=abc123
+```
 
 ## Desktop environments
 
