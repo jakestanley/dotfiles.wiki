@@ -157,12 +157,14 @@ These packages are provided via third party repositories and can be installed an
 
 Some software requires manual intervention. Fortunately this is a short list.
 
-- ohmyzsh [(website)](http://ohmyz.sh/)
 - fzf [(github)](https://github.com/junegunn/fzf/)
 - fly
 - IntelliJ IDEA Ultimate Edition [(website)](https://www.jetbrains.com/idea/download/)
 - Oracle SQL Developer [(website)](http://www.oracle.com/technetwork/developer-tools/sql-developer/downloads/index.html)
 
+### oh-my-zsh
+- [(ohmyzsh)](http://ohmyz.sh/)
+- [(zsh-dropbox)](https://github.com/unixorn/zsh-dropbox)
 ## Dropbox
 
 Dropbox has a user `systemd` service that can be enabled and started with `sudo systemctl status dropbox@jake`. Check the status for a link that you can use to link your Dropbox account.
