@@ -50,12 +50,11 @@ YMMV.
 - paint.net
 - nmm (Nexus Mod Manager)
 - gitkraken
+- cdex (Rip CDs)
+- lame (MP3 encoding library)
 
 #### Trialing
-- hashtab
-- tiled
-- lame (MP3 encoding library)
-- cdex (Rip CDs)
+- owncloud-client
 - docker-kitematic
 
 ### Legacy
