@@ -40,7 +40,6 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - xdotool
 - pcmanfm
 - screenfetch
-- xscreensaver
 - ttf-ubuntu-font-family
 - dunst
 - rofi
@@ -111,6 +110,7 @@ gpasswd -a jake docker
 - clipmenu (clipboard management)
 - diceware
 - tkpacman
+- lemonbar-git
 
 ### Obtaining AUR packages
 
