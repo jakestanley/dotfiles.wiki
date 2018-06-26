@@ -9,7 +9,7 @@ One of the benefits of using VirtualBox is that I can take snapshots of the syst
 - `/` (root drive) should be on a normal drive
 - `/home` should be on a write through drive
 - `/var/lib/docker` should be on a write through drive
-- Use fixed drive sizes where possible unless you're worried about write cycles
+- Use fixed drives where possible unless you're worried about write cycles
 
 ## Guest Settings
 
