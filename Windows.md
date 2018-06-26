@@ -12,7 +12,7 @@ YMMV.
 - git
 - vim
 - 1password
-- treesizefree
+- treesizefree [https://www.jam-software.com/company/freeware_license.shtml](commercial use permitted)
 - Lightshot
 - virtualbox
 - putty
