@@ -9,6 +9,7 @@ YMMV.
 ### Chocolatey
 
 - sublimetext3
+- pia
 - git
 - vim
 - 1password
