@@ -60,6 +60,7 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - go
 - gdb
 - liteide
+- ncdu
 - lxappearance
 - dconf-editor
 - clementine
