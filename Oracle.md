@@ -7,8 +7,7 @@ Some software licenses prohibit distribution via third party package management 
 
 ## Installing SQL*Plus on Ubuntu
 - [Install on Ubuntu](https://gist.github.com/tcnksm/7316877)
-- Export LD_LIBRARY_PATH (and add to profile) 
-    - `export LD_LIBRARY_PATH="/usr/lib/oracle/18.3/client64/lib"`
+- Add LD_LIBRARY_PATH export to Bash/Zsh profiles
 ```
 # Add Oracle lib LD_LIBRARY_PATH export to Zsh profile
 if [[ -f ~/.zprofile ]]; then
@@ -24,6 +23,7 @@ if [[ -f ~/.profile ]]; then
     fi
 fi
 ```
+- Start a new shell
 
 # SQL Developer
 - TODO
