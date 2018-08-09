@@ -12,18 +12,18 @@ Some software licenses prohibit distribution via third party package management 
 # Add Oracle lib LD_LIBRARY_PATH export to Zsh profile
 if [[ -f ~/.zprofile ]]; then
     if [[ $(cat ~/.zprofile | grep -c "export LD_LIBRARY_PATH") == "0" ]]; then
-        echo "export LD_LIBRARY_PATH=\"$LD_LIBRARY_PATH:/usr/lib/oracle/18.3/client64/lib\"" >> ~/.zprofile;
+        echo "export LD_LIBRARY_PATH=\"/usr/lib/oracle/18.3/client64/lib:$LD_LIBRARY_PATH\"" >> ~/.zprofile;
     fi
 fi
 
 # Add Oracle lib LD_LIBRARY_PATH export to Bash profile
 if [[ -f ~/.profile ]]; then
     if [[ $(cat ~/.profile | grep -c "export LD_LIBRARY_PATH") == "0" ]]; then
-        echo "export LD_LIBRARY_PATH=\"$LD_LIBRARY_PATH:/usr/lib/oracle/18.3/client64/lib\"" >> ~/.profile;
+        echo "export LD_LIBRARY_PATH=\"/usr/lib/oracle/18.3/client64/lib:$LD_LIBRARY_PATH\"" >> ~/.profile;
     fi
 fi
 ```
-- Start a new shell
+- Logout and log back in again, or run ``
 
 # SQL Developer
 - TODO
