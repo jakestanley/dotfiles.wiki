@@ -53,6 +53,8 @@ YMMV.
 - gitkraken
 - cdex (Rip CDs)
 - lame (MP3 encoding library)
+- postman
+- soapui
 
 #### Trialing
 - owncloud-client
