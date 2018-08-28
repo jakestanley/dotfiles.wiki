@@ -14,6 +14,7 @@ YMMV.
 - vim
 - 1password
 - treesizefree [commercial use permitted](https://www.jam-software.com/company/freeware_license.shtml)
+- sourcetree
 - Lightshot
 - virtualbox
 - putty
