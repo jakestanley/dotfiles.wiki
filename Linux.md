@@ -2,7 +2,10 @@
 
 My distro of choice for a while has been Arch Linux. The AUR makes it really easy to get hold of non-core software.
 
-## Official Arch Linux packages
+## Ubuntu 18.04
+- libxml2-utils (provides xmllint binary)
+
+## Arch Linux packages
 
 These packages are available in the official Arch Linux repositories
 
