@@ -59,6 +59,7 @@ YMMV.
 - soapui
 
 #### Trialing
+- mobaxterm
 - owncloud-client
 - docker-kitematic
 
