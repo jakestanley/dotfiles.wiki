@@ -57,11 +57,10 @@ YMMV.
 - lame (MP3 encoding library)
 - postman
 - soapui
+- conemu
 
 #### Trialing
-- mobaxterm
-- owncloud-client
-- docker-kitematic
+- vscode (for node debugging)
 
 ### Legacy
 - f.lux
