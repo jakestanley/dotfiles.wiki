@@ -66,11 +66,16 @@ YMMV.
 - f.lux
 
 ### Manual
-- DBeaver Community
-- Oracle JDK 8
-- [partitionwizard](https://www.partitionwizard.com/)
+
+##### Games
+- Blizzard App
+- Zandronum
 - [jnes](https://www.emuparadise.me/Nintendo_Entertainment_System_Emulators/Windows/JNES/46)
+
+##### Other
+- DBeaver Community
+- Oracle JDK 8 (use sdkman)
+- [partitionwizard](https://www.partitionwizard.com/)
 - Docker or Docker Toolbox (pick one. voids VirtualBox)
 - Eclipse IDE for Java
-- Blizzard App
 - [gcc](https://sourceforge.net/projects/tdm-gcc/files/) - the regular MinGW installer currently doesn't work
