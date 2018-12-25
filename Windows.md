@@ -58,6 +58,7 @@ YMMV.
 - postman
 - soapui
 - conemu
+- gamesavemanager
 
 #### Trialing
 - vscode (for node debugging)
