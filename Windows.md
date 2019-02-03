@@ -59,6 +59,7 @@ YMMV.
 - soapui
 - conemu
 - gamesavemanager
+- etcher
 
 #### Trialing
 - vscode (for node debugging)
