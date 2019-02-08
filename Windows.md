@@ -61,6 +61,9 @@ YMMV.
 - gamesavemanager
 - etcher
 
+#### Emulation
+- retroarch
+
 #### Trialing
 - vscode (for node debugging)
 
