@@ -2,8 +2,12 @@
 
 My distro of choice for a while has been Arch Linux. The AUR makes it really easy to get hold of non-core software.
 
-## Ubuntu 18.04
-- libxml2-utils (provides xmllint binary)
+## Locale
+
+Set UK locale for X11 with (assuming you've already generated en_GB.UTF-8 locales)
+```
+localectl set-x11-keymap gb
+```
 
 ## Arch Linux packages
 
