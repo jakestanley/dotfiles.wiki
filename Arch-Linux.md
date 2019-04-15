@@ -2,11 +2,21 @@
 
 My distro of choice for a while has been Arch Linux. The AUR makes it really easy to get hold of non-core software.
 
+## pacstrap
+```
+pacstrap /mnt base base-devel zsh vim git htop tree rsync ncdu wget curl
+```
+
 ## Locale
 
 Set UK locale for X11 with (assuming you've already generated en_GB.UTF-8 locales)
 ```
 localectl set-x11-keymap gb
+```
+
+## networking
+```
+systemctl enable dhcpcd
 ```
 
 ## Arch Linux packages
