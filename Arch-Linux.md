@@ -31,6 +31,19 @@ KEYMAP=uk
 FONT=Lat2-Terminus16
 ```
 
+## greeter
+If you're on Manjaro, there's the `lightdm-webkit2-greeter-manjaro` package.
+```
+pacman -S lightdm lightdm-webkit2-greeter
+systemctl enable lightdm.service
+```
+Edit `/etc/lightdm/lightdm.conf` to add the greeter under the `[Seat:*]` section, e.g
+```
+[Seat:*]
+#some-other-variables
+greeter-session=lightdm-webkit2-greeter
+```
+
 ## Arch Linux packages
 
 These packages are available in the official Arch Linux repositories
