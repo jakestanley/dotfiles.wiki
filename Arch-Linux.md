@@ -1,6 +1,7 @@
 # Linux
 
 My distro of choice for a while has been Arch Linux. The AUR makes it really easy to get hold of non-core software.
+_N.B Manjaro Architect simplifies a lot of this setup, whilst still providing a decent Arch Linux experience._
 
 ## pacstrap
 ```
@@ -17,6 +18,17 @@ localectl set-x11-keymap gb
 ## networking
 ```
 systemctl enable dhcpcd
+```
+
+## sick terminal fonts
+To get the awesome TTY theme that is used in the Manjaro Architect live iso, do this.
+```
+pacman -S maia-console
+```
+also set up `/etc/vconsole.conf` like so
+```
+KEYMAP=uk
+FONT=Lat2-Terminus16
 ```
 
 ## Arch Linux packages
