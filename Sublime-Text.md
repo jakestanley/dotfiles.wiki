@@ -1,8 +1,6 @@
 # Sublime Text 3
 
-I like my Sublime Text experience to be consistent. I'm currently targeting Sublime Text 3 (Build 3143)
-
-You can install multiple packages at once with package control using `Package Control: Advanced Install Package` from the command palette.
+Correct as of Sublime Text 3 (Build 3208)
 
 ## Packages
 
