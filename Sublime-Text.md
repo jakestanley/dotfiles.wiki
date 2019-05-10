@@ -6,6 +6,7 @@ You can install multiple packages at once with package control using `Package Co
 
 ## Packages
 
+### Standard
 - Package Control
 - SublimeLinter
 - SublimeLinter-shellcheck
@@ -14,21 +15,18 @@ You can install multiple packages at once with package control using `Package Co
 - TrailingSpaces
 - SqlBeautifier
 - AppendComma
-- TypeScript
 - AppendSemiColon
-- ShellScriptImproved
-- Golang Build
 - YAML Nav
 - Markdown Preview
 - JsFormat
-- JSHint (requires `npm install -g jshint`)
 - Git
 - Indent XML
 - Base16 Color Schemes
-- Color Highlighter
-- ShellScriptImproved
 - Case Conversion
 
-Trialling
-- [cucumber](https://packagecontrol.io/packages/Cucumber)
-- [Gherkin (Cucumber) Formatter](https://packagecontrol.io/packages/Gherkin%20(Cucumber)%20Formatter)
+### Situational
+- TypeScript
+- JSHint (requires `npm install -g jshint`)
+- JsFormat
+- Golang Build
+- Color Highlighter
