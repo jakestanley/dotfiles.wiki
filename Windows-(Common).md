@@ -8,6 +8,7 @@ YMMV.
 
 ### Chocolatey
 
+- colorcop (colour picker as i'm colour blind)
 - sublimetext3
 - pia
 - git
