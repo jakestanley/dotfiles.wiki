@@ -20,7 +20,14 @@ localectl set-x11-keymap gb
 systemctl enable dhcpcd
 ```
 
-## sick terminal fonts
+## Fonts
+
+- gtk2fontsel
+- ttf-ubuntu-font-family
+- noto-fonts
+- gucharmap (for powerline, etc)
+
+### sick terminal fonts
 To get the awesome TTY theme that is used in the Manjaro Architect live iso, do this.
 ```
 pacman -S maia-console
@@ -82,18 +89,18 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - xdotool
 - pcmanfm
 - screenfetch
-- ttf-ubuntu-font-family
+
 - dunst
 - rofi
 - unzip
 - xorg-xsetroot
 - tk (dependency for gitk for some reason)
 - chromium
-- noto-fonts
+
 - gitg
 - xorg-xcalc
 - xorg-xkill
-- gtk2fontsel
+
 - meld
 - wget
 - jq
