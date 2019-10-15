@@ -6,6 +6,11 @@
 - dbus-python
 - nvpy
 
+### Mopidy
+*Requires Mopidy, available in regular repositories*
+- [mopidy-soundcloud](https://github.com/mopidy/mopidy-soundcloud)
+- [mopidy-spotify-web](https://github.com/lfcabend/mopidy-spotify-web)
+
 ### Obtaining the Python package manager 'pip'
 
 I think I've set up python/pip incorrectly every time I've done it until now, so I'm going to try and document what I consider the _right_ way to do it. You should do this when logged in as your day to day user.
