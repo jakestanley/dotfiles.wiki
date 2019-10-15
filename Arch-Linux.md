@@ -93,7 +93,7 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - gitg
 - xorg-xcalc
 - xorg-xkill
-- xorg-xfontsel
+- gtk2fontsel
 - meld
 - wget
 - jq
