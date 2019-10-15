@@ -4,6 +4,7 @@
 - awsebcli
 - boto3
 - dbus-python
+- nvpy
 
 ### Obtaining the Python package manager 'pip'
 
