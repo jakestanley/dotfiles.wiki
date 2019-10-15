@@ -1,0 +1,1 @@
+- [Polybar complains that shared library libjsoncpp.so.20 cannot be found](https://github.com/polybar/polybar/wiki/Known-Issues#error-while-loading-shared-libraries-libjsoncpp)
