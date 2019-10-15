@@ -116,6 +116,10 @@ In my experience video drivers cause me the most issues so I'm putting the basic
 - gwenview
 - dbeaver
 
+### Music
+- mopidy
+- ncmpcpp
+
 #### multilib
 
 this repository can be added by uncommenting the `[multilib]` section in `/etc/pacman.conf`
