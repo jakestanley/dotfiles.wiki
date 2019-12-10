@@ -61,6 +61,7 @@ YMMV.
 - conemu
 - gamesavemanager
 - etcher
+- stardock-fences
 
 #### Emulation
 - retroarch
