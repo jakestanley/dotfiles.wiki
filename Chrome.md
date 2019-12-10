@@ -5,17 +5,20 @@ I have numerous configurations for my Chrome setup depending on whether I'm at h
 Don't sync history and open tabs on a work machine!
 
 ## Extensions
-
-- 1Password
-- JSON Viewer
+- 1Password or 1Password X
 - Privacy Badger
 - Vimium
 - uBlock Origin
 - Save to Pocket
-- Read Mode
-- Empty New Tab Page
+- Dark Reader
 
 ### Work
+- JSON Viewer
+- Vue Devtools
+
+### Retired
+- Read Mode
 - Lastpass
 - SwitchyOmega
 - ChroPath (XPath)
+- Empty New Tab Page
