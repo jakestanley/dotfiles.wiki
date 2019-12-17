@@ -6,3 +6,5 @@
 # Plugins
 - Lombok Plugin
 - SonarLint
+- AWS Toolkit
+- Nyan Progress Bar
