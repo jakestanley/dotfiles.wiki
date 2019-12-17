@@ -10,6 +10,7 @@ YMMV.
 
 - colorcop (colour picker as i'm colour blind)
 - sublimetext3
+- nodist
 - pia
 - git
 - vim
