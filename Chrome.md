@@ -11,6 +11,8 @@ Don't sync history and open tabs on a work machine!
 - uBlock Origin
 - Save to Pocket
 - Dark Reader
+- HTTPS Everywhere
+    - Make sure "Encrypt All Sites Eligible" is enabled (disabled by default)
 
 ### Work
 - JSON Viewer
