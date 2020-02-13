@@ -6,6 +6,10 @@ YMMV.
 
 ## Packages
 
+### [Scoop](https://scoop.sh/)
+
+- cmake
+
 ### Chocolatey
 
 - colorcop (colour picker as i'm colour blind)
