@@ -41,7 +41,6 @@ YMMV.
 - 7zip
 - checksum
 - ditto
-- spotify
 - itunes
 - classic-shell
 - googlechrome
@@ -67,15 +66,9 @@ YMMV.
 - gamesavemanager
 - etcher
 - stardock-fences
-
-#### Emulation
+- vscode
 - retroarch
-
-#### Trialing
-- vscode (for node debugging)
-
-### Legacy
-- f.lux
+- lastfmscrobbler (then install itunes plugin)
 
 ### Manual
 
@@ -86,7 +79,7 @@ YMMV.
 
 ##### Other
 - DBeaver Community
-- Oracle JDK 8 (use sdkman)
+- Zulu JDK 11 (use sdkman)
 - [partitionwizard](https://www.partitionwizard.com/)
 - Docker or Docker Toolbox (pick one. voids VirtualBox)
 - Eclipse IDE for Java
