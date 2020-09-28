@@ -12,7 +12,7 @@ YMMV.
 
 ### Games
 - gzdoom
-- RocketLauncher2 (doom launcher)
+- [DoomRunner](https://github.com/Youda008/DoomRunner)
 
 ### Chocolatey
 
