@@ -10,6 +10,10 @@ YMMV.
 
 - cmake
 
+### Games
+- gzdoom
+- RocketLauncher2 (doom launcher)
+
 ### Chocolatey
 
 - colorcop (colour picker as i'm colour blind)
